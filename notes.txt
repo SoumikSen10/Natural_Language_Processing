@@ -1,0 +1,11 @@
+Initiating seperate virtual environment setup for project development.
+
+--> conda create -p venv python==3.12
+
+To activate the environment,
+
+--> conda activate venv/
+
+Install ipykernel package to run code cells in Jupyter Notebook.
+
+--> pip install ipykernel

@@ -1,0 +1,13 @@
+prefix=D:/Generative_AI_Learning/Python_Revision/venv/Library
+exec_prefix=D:/Generative_AI_Learning/Python_Revision/venv/Library
+libdir=D:/Generative_AI_Learning/Python_Revision/venv/Library/lib
+sharedlibdir=D:/Generative_AI_Learning/Python_Revision/venv/Library/lib
+includedir=D:/Generative_AI_Learning/Python_Revision/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

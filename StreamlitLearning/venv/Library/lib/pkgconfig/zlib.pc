@@ -1,0 +1,13 @@
+prefix=D:/Generative_AI_Learning/StreamlitLearning/venv/Library
+exec_prefix=D:/Generative_AI_Learning/StreamlitLearning/venv/Library
+libdir=D:/Generative_AI_Learning/StreamlitLearning/venv/Library/lib
+sharedlibdir=D:/Generative_AI_Learning/StreamlitLearning/venv/Library/lib
+includedir=D:/Generative_AI_Learning/StreamlitLearning/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

@@ -1,0 +1,20 @@
+Introduction to Lists in Python
+
+Lists are ordered, mutable collections of items.
+They can contain items of different data types.
+
+
+
+Introduction to Tuples in Python
+
+Tuples are ordered collection of items that are immutable. They are similar to lists, but their immutability makes them different.
+
+
+
+Introduction to Dictionaries in Python
+
+Dictionaries are unordered collections of key-value pairs. They store data in key-value pairs. Keys must be unique and immutable (e.g., strings, numbers, or tuples), while values can be of any type.
+
+Introduction to Sets in Python
+
+Sets are unordered collections of unique items. They are mutable, but the items contained in a set must be immutable. Sets are commonly used for membership testing and eliminating duplicate entries.
